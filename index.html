@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Привет</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Шапка с видео -->
+  <header class="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="media/header-video.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="fade-in">ну привет что-ли</h1>
+      <p class="fade-in delay-1">как ты, как дела, что нового</p>
+    </div>
+  </header>
+
+  <!-- Вступительный текст -->
+  <section class="intro">
+    <p class="fade-in-scroll">
+      если ты видишь этот сайт — значит неделька прошла не зря. честно, начал я его делать ещё
+      по ситуации с глебом, ну потом у нас наладилось всё и я забросил. а вот неделю назад ± решил продолжить.
+    </p>
+    <p class="fade-in-scroll">
+      если есть желание — можешь потом в лс ответить на эти вопросы, или тут на сайте. решать тебе, можешь и не отвечать.
+    </p>
+  </section>
+
+  <!-- Блок вопросов -->
+  <section class="questions">
+    <h2 class="fade-in-scroll">ответь на вопросы</h2>
+
+    <form id="questionsForm">
+      <div class="question fade-in-scroll">
+        <label>1. Как ты сейчас? Правда, без "норм".</label>
+        <textarea name="q1" rows="3" placeholder="твой ответ..." required></textarea>
+      </div>
+
+      <div class="question fade-in-scroll">
+        <label>2. Ты счастлива?</label>
+        <textarea name="q2" rows="3" placeholder="твой ответ..." required></textarea>
+      </div>
+
+      <div class="question fade-in-scroll">
+        <label>3. Что ты чувствуешь, читая это всё?</label>
+        <textarea name="q3" rows="3" placeholder="твой ответ..."></textarea>
+      </div>
+
+      <div class="question fade-in-scroll">
+        <label>4. Есть что сказать мне напоследок?</label>
+        <textarea name="q4" rows="3" placeholder="твой ответ..."></textarea>
+      </div>
+
+      <button type="submit" class="btn fade-in-scroll">отправить</button>
+    </form>
+
+    <!-- Блок, который появится после нажатия "отправить" -->
+    <div id="resultBlock" style="display: none; margin-top: 30px; text-align: center;">
+      <p style="color: #fff; margin-bottom: 15px;">Готово! Выбери, как тебе удобнее передать ответы:</p>
+      <button id="copyBtn" class="btn" style="background: #333; margin-bottom: 10px;">Скопировать текст</button>
+      <br>
+      <button id="downloadBtn" class="btn" style="background: #5a0000;">Скачать файлом</button>
+      <p id="statusMsg" style="color: #4caf50; margin-top: 15px; font-weight: bold;"></p>
+    </div>
+  </section>
+
+  <!-- Кнопка далее -->
+  <section class="next-section">
+    <a href="page2.html" class="btn btn-next fade-in-scroll">далее →</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
